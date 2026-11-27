@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.VEROPS.GlassCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/verops_glass_fill</item>
+        <item name="strokeColor">@color/verops_glass_border</item>
+        <item name="strokeWidth">@dimen/glass_border_width</item>
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+
+    <style name="Widget.VEROPS.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/verops_primary</item>
+        <item name="android:textColor">@color/verops_on_primary</item>
+        <item name="iconTint">@color/verops_on_primary</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.VEROPS.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/verops_primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/verops_text_primary</item>
+        <item name="iconTint">@color/verops_text_primary</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.VEROPS.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/verops_primary_container</item>
+        <item name="android:textColor">@color/verops_on_primary_container</item>
+        <item name="iconTint">@color/verops_on_primary_container</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.VEROPS.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/verops_primary</item>
+        <item name="boxBackgroundColor">@color/verops_glass_fill_strong</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_md</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_md</item>
+        <item name="hintTextColor">@color/verops_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.Display" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/verops_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/verops_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.SectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/verops_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/verops_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/verops_text_muted</item>
+    </style>
+
+    <style name="TextAppearance.VEROPS.Mono" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textColor">@color/verops_text_secondary</item>
+    </style>
+</resources>

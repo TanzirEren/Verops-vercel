@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        style="@style/TextAppearance.VEROPS.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create a Personal Access Token at vercel.com/account/tokens. Tokens are validated via Vercel API and encrypted via Android Keystore." />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_dialog_open_tokens"
+        style="@style/Widget.VEROPS.Button.Outlined"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/btn_open_vercel_tokens"
+        app:icon="@drawable/ic_external" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.VEROPS.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/hint_account_label">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_dialog_account_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.VEROPS.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="@string/hint_pat_token"
+        app:endIconMode="password_toggle">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_dialog_pat_token"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/jetbrains_mono"
+            android:inputType="textPassword"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VEROPS</string>
+    <string name="app_subtitle">Your Vercel Control Center</string>
+    <string name="app_tagline">Your Cloud. Your Control.</string>
+    <string name="brand_company">TENIx</string>
+    <string name="brand_footer">VEROPS by TENIx · Your Cloud. Your Control.</string>
+
+    <!-- Onboarding & Login Guide -->
+    <string name="onboarding_title">Connect to Vercel</string>
+    <string name="onboarding_step1_title">Your Vercel Control Center</string>
+    <string name="onboarding_step1_desc">Manage projects, GitHub and mobile deployments, environment secrets, live logs, domains, and Telegram webhook bots directly from Android.</string>
+    <string name="onboarding_step2_title">How to Get a Personal Access Token</string>
+    <string name="onboarding_step2_desc">1. Open vercel.com/account/tokens.\n2. Click Create Token, enter a descriptive name like VEROPS Mobile.\n3. Select your Personal Account or Team scope and expiration.\n4. Copy the token once and paste it below.</string>
+    <string name="onboarding_step3_title">Keystore-Backed Zero-Trust Storage</string>
+    <string name="onboarding_step3_desc">Tokens are encrypted with Android Keystore AES-256-GCM before storage, excluded from cloud backups, redacted from diagnostics, and sent only to official Vercel APIs.</string>
+    <string name="btn_open_vercel_tokens">Open vercel.com/account/tokens</string>
+    <string name="btn_validate_connect">Validate &amp; Connect</string>
+    <string name="btn_explore_demo">Explore Demo Mode</string>
+    <string name="hint_account_label">Account Name (e.g. Work, Personal)</string>
+    <string name="hint_pat_token">Vercel Personal Access Token</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_deployments">Deploys</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_accounts">Account Manager</string>
+    <string name="nav_teams">Team Selector</string>
+    <string name="nav_github_import">GitHub Import</string>
+    <string name="nav_mobile_deploy">Mobile Folder Deploy</string>
+    <string name="nav_zip_deploy">ZIP Archive Deploy</string>
+    <string name="nav_telegram_bots">Telegram Bot Manager</string>
+    <string name="nav_telegram_wizard">Telegram Bot Wizard</string>
+    <string name="nav_edge_config">Edge Config</string>
+    <string name="nav_webhooks">Webhooks</string>
+    <string name="nav_firewall">Firewall / WAF</string>
+    <string name="nav_api_inspector">API Request Inspector</string>
+    <string name="nav_notifications">Notifications Center</string>
+    <string name="nav_activity">Activity History</string>
+    <string name="nav_search">Global Search</string>
+
+    <!-- Common Actions & States -->
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share Redacted Report</string>
+    <string name="action_open_dashboard">Open in Vercel Dashboard</string>
+    <string name="action_switch_team">Switch Team</string>
+    <string name="demo_mode_banner">DEMO MODE ACTIVE · Sample Infrastructure Data Only</string>
+    <string name="offline_banner">Offline · Check your network connection and tap Retry.</string>
+    <string name="env_redeploy_notice">Changes to environment variables apply to new deployments only. Older deployments keep their build-time snapshot until redeployed.</string>
+    <string name="env_secret_mask_notice">Vercel API may mask or omit previously stored sensitive values. Enter a new value to replace this secret securely.</string>
+    <string name="telegram_webhook_architecture_notice">Vercel Serverless Functions are request-driven and do not support permanent background polling loops or unrestricted always-running bot processes. VEROPS configures secure HTTPS webhooks with short-lived per-request execution.</string>
+    <string name="cd_verops_logo">VEROPS VR geometric monogram</string>
+    <string name="cd_open_drawer">Open navigation drawer</string>
+    <string name="cd_global_search">Open global search</string>
+    <string name="cd_notifications">Open notifications center</string>
+</resources>

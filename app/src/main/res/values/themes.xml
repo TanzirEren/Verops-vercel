@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VEROPS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verops_primary</item>
+        <item name="colorOnPrimary">@color/verops_on_primary</item>
+        <item name="colorPrimaryContainer">@color/verops_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/verops_on_primary_container</item>
+        <item name="colorSecondary">@color/verops_secondary</item>
+        <item name="colorOnSecondary">@color/verops_on_secondary</item>
+        <item name="colorSurface">@color/verops_surface</item>
+        <item name="colorOnSurface">@color/verops_text_primary</item>
+        <item name="colorSurfaceVariant">@color/verops_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/verops_text_secondary</item>
+        <item name="colorOutline">@color/verops_glass_border</item>
+        <item name="colorError">@color/status_error_fg</item>
+        <item name="android:colorBackground">@color/verops_bg</item>
+        <item name="android:windowBackground">@color/verops_bg</item>
+        <item name="android:statusBarColor">@color/verops_header_bg</item>
+        <item name="android:navigationBarColor">@color/verops_bottom_nav_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="materialCardViewStyle">@style/Widget.VEROPS.GlassCard</item>
+        <item name="materialButtonStyle">@style/Widget.VEROPS.Button.Primary</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.VEROPS.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.VEROPS.TextInputLayout</item>
+    </style>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme Semantic Tokens (Dark Mode: Deep Olive Night + Cream Ink) -->
+    <color name="verops_bg">#181A13</color>
+    <color name="verops_surface">#22241B</color>
+    <color name="verops_surface_elevated">#2B2E22</color>
+    <color name="verops_surface_variant">#313427</color>
+    <color name="verops_glass_fill">#CC27291E</color>
+    <color name="verops_glass_fill_strong">#EB2B2E22</color>
+    <color name="verops_glass_border">#33EDE6D4</color>
+    <color name="verops_glass_highlight">#1AEDE6D4</color>
+
+    <color name="verops_primary">#4B4D39</color>
+    <color name="verops_on_primary">#EDE6D4</color>
+    <color name="verops_primary_container">#393B2B</color>
+    <color name="verops_on_primary_container">#EDE6D4</color>
+
+    <color name="verops_secondary">#B8B19D</color>
+    <color name="verops_on_secondary">#1B1D15</color>
+
+    <color name="verops_text_primary">#EDE6D4</color>
+    <color name="verops_text_secondary">#CBC4B1</color>
+    <color name="verops_text_muted">#9B9583</color>
+    <color name="verops_divider">#29EDE6D4</color>
+
+    <!-- Nav & Header Chrome -->
+    <color name="verops_header_bg">#22241B</color>
+    <color name="verops_header_fg">#EDE6D4</color>
+    <color name="verops_bottom_nav_bg">#22241B</color>
+    <color name="verops_bottom_nav_active">#EDE6D4</color>
+    <color name="verops_bottom_nav_inactive">#99EDE6D4</color>
+    <color name="verops_bottom_nav_indicator">#33EDE6D4</color>
+
+    <!-- Terminal / Monospace Log Panel -->
+    <color name="verops_terminal_bg">#13150F</color>
+    <color name="verops_terminal_fg">#EDE6D4</color>
+    <color name="verops_terminal_muted">#9E9886</color>
+
+    <!-- Muted Harmonized Semantic Status Colors (Dark Mode) -->
+    <color name="status_ready_fg">#A9CFB5</color>
+    <color name="status_ready_bg">#253A2D</color>
+    <color name="status_building_fg">#DFC086</color>
+    <color name="status_building_bg">#3B311E</color>
+    <color name="status_error_fg">#E3A39D</color>
+    <color name="status_error_bg">#412422</color>
+    <color name="status_queued_fg">#B4C4CD</color>
+    <color name="status_queued_bg">#273035</color>
+
+    <color name="skeleton_base">#26EDE6D4</color>
+    <color name="skeleton_highlight">#40EDE6D4</color>
+</resources>

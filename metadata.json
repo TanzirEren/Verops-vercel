@@ -1,0 +1,6 @@
+{
+  "name": "VEROPS",
+  "description": "VEROPS — Your Vercel Control Center by TENIx. Native Java/XML Android client for managing Vercel projects, deployments, logs, domains, environment variables, and Telegram webhook bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

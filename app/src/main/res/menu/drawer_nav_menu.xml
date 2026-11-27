@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_workspace" android:checkableBehavior="single">
+        <item android:id="@+id/nav_dashboard" android:icon="@drawable/ic_dashboard" android:title="@string/nav_dashboard" />
+        <item android:id="@+id/nav_projects" android:icon="@drawable/ic_projects" android:title="@string/nav_projects" />
+        <item android:id="@+id/nav_deployments" android:icon="@drawable/ic_deployments" android:title="@string/nav_deployments" />
+    </group>
+    <item android:title="Deploy Workflows">
+        <menu>
+            <item android:id="@+id/nav_create_project" android:icon="@drawable/ic_add" android:title="Create Project" />
+            <item android:id="@+id/nav_github_import" android:icon="@drawable/ic_github" android:title="@string/nav_github_import" />
+            <item android:id="@+id/nav_mobile_deploy" android:icon="@drawable/ic_folder" android:title="@string/nav_mobile_deploy" />
+            <item android:id="@+id/nav_zip_deploy" android:icon="@drawable/ic_zip" android:title="@string/nav_zip_deploy" />
+        </menu>
+    </item>
+    <item android:title="Platform &amp; Automation">
+        <menu>
+            <item android:id="@+id/nav_telegram_bots" android:icon="@drawable/ic_telegram" android:title="@string/nav_telegram_bots" />
+            <item android:id="@+id/nav_telegram_wizard" android:icon="@drawable/ic_add" android:title="@string/nav_telegram_wizard" />
+            <item android:id="@+id/nav_edge_config" android:icon="@drawable/ic_edge_config" android:title="@string/nav_edge_config" />
+            <item android:id="@+id/nav_webhooks" android:icon="@drawable/ic_webhook" android:title="@string/nav_webhooks" />
+            <item android:id="@+id/nav_firewall" android:icon="@drawable/ic_firewall" android:title="@string/nav_firewall" />
+        </menu>
+    </item>
+    <item android:title="Diagnostics &amp; Accounts">
+        <menu>
+            <item android:id="@+id/nav_accounts" android:icon="@drawable/ic_account" android:title="@string/nav_accounts" />
+            <item android:id="@+id/nav_teams" android:icon="@drawable/ic_team" android:title="@string/nav_teams" />
+            <item android:id="@+id/nav_api_inspector" android:icon="@drawable/ic_terminal" android:title="@string/nav_api_inspector" />
+            <item android:id="@+id/nav_activity" android:icon="@drawable/ic_cron" android:title="@string/nav_activity" />
+            <item android:id="@+id/nav_notifications" android:icon="@drawable/ic_notifications" android:title="@string/nav_notifications" />
+            <item android:id="@+id/nav_settings" android:icon="@drawable/ic_settings" android:title="@string/nav_settings" />
+        </menu>
+    </item>
+</menu>

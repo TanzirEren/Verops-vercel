@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Palette: Dark Olive (#4B4D39) & Cream (#EDE6D4) -->
+    <color name="dark_olive">#4B4D39</color>
+    <color name="dark_olive_deep">#353728</color>
+    <color name="dark_olive_ink">#25271B</color>
+    <color name="olive_muted">#666850</color>
+    <color name="olive_subtle">#878971</color>
+
+    <color name="cream">#EDE6D4</color>
+    <color name="cream_light">#F6F2E7</color>
+    <color name="cream_elevated">#FAF7EF</color>
+    <color name="cream_variant">#E1D8C2</color>
+    <color name="cream_deep">#D2C7AE</color>
+
+    <!-- Theme Semantic Tokens (Light Mode: Cream Canvas + Dark Olive Anchors) -->
+    <color name="verops_bg">@color/cream</color>
+    <color name="verops_surface">@color/cream_light</color>
+    <color name="verops_surface_elevated">@color/cream_elevated</color>
+    <color name="verops_surface_variant">@color/cream_variant</color>
+    <color name="verops_glass_fill">#CCFAF7EF</color>
+    <color name="verops_glass_fill_strong">#EBFAF7EF</color>
+    <color name="verops_glass_border">#304B4D39</color>
+    <color name="verops_glass_highlight">#66FFFFFF</color>
+
+    <color name="verops_primary">@color/dark_olive</color>
+    <color name="verops_on_primary">@color/cream</color>
+    <color name="verops_primary_container">#D7D2BE</color>
+    <color name="verops_on_primary_container">@color/dark_olive_ink</color>
+
+    <color name="verops_secondary">@color/olive_muted</color>
+    <color name="verops_on_secondary">@color/cream_elevated</color>
+
+    <color name="verops_text_primary">@color/dark_olive_ink</color>
+    <color name="verops_text_secondary">@color/dark_olive</color>
+    <color name="verops_text_muted">@color/olive_muted</color>
+    <color name="verops_divider">#244B4D39</color>
+
+    <!-- Nav & Header Chrome -->
+    <color name="verops_header_bg">@color/dark_olive</color>
+    <color name="verops_header_fg">@color/cream</color>
+    <color name="verops_bottom_nav_bg">@color/dark_olive</color>
+    <color name="verops_bottom_nav_active">@color/cream</color>
+    <color name="verops_bottom_nav_inactive">#B3EDE6D4</color>
+    <color name="verops_bottom_nav_indicator">#33EDE6D4</color>
+
+    <!-- Terminal / Monospace Log Panel -->
+    <color name="verops_terminal_bg">#27291E</color>
+    <color name="verops_terminal_fg">@color/cream</color>
+    <color name="verops_terminal_muted">#B8B29F</color>
+
+    <!-- Muted Harmonized Semantic Status Colors (No Neon) -->
+    <color name="status_ready_fg">#345E45</color>
+    <color name="status_ready_bg">#DCE6DD</color>
+    <color name="status_building_fg">#7F5E24</color>
+    <color name="status_building_bg">#EDE2C9</color>
+    <color name="status_error_fg">#8B3B35</color>
+    <color name="status_error_bg">#EEDAD7</color>
+    <color name="status_queued_fg">#465660</color>
+    <color name="status_queued_bg">#DCE2E5</color>
+
+    <color name="skeleton_base">#264B4D39</color>
+    <color name="skeleton_highlight">#404B4D39</color>
+</resources>

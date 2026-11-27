@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment android:id="@+id/nav_dashboard" android:name="com.verops.jxs.ui.fragment.DashboardFragment" android:label="@string/nav_dashboard" />
+    <fragment android:id="@+id/nav_projects" android:name="com.verops.jxs.ui.fragment.ProjectExplorerFragment" android:label="@string/nav_projects" />
+    <fragment android:id="@+id/nav_deployments" android:name="com.verops.jxs.ui.fragment.DeploymentHistoryFragment" android:label="@string/nav_deployments" />
+    <fragment android:id="@+id/nav_tools" android:name="com.verops.jxs.ui.fragment.ToolsHubFragment" android:label="@string/nav_tools" />
+    <fragment android:id="@+id/nav_settings" android:name="com.verops.jxs.ui.fragment.SettingsFragment" android:label="@string/nav_settings" />
+
+    <fragment android:id="@+id/nav_accounts" android:name="com.verops.jxs.ui.fragment.AccountManagerFragment" android:label="@string/nav_accounts" />
+    <fragment android:id="@+id/nav_teams" android:name="com.verops.jxs.ui.fragment.TeamSelectorFragment" android:label="@string/nav_teams" />
+    <fragment android:id="@+id/nav_project_detail" android:name="com.verops.jxs.ui.fragment.ProjectDetailFragment" android:label="Project Details" />
+    <fragment android:id="@+id/nav_create_project" android:name="com.verops.jxs.ui.fragment.CreateProjectFragment" android:label="Create Project" />
+    <fragment android:id="@+id/nav_github_import" android:name="com.verops.jxs.ui.fragment.GitHubImportFragment" android:label="@string/nav_github_import" />
+    <fragment android:id="@+id/nav_mobile_deploy" android:name="com.verops.jxs.ui.fragment.MobileDeployFragment" android:label="@string/nav_mobile_deploy" />
+    <fragment android:id="@+id/nav_zip_deploy" android:name="com.verops.jxs.ui.fragment.ZipDeployFragment" android:label="@string/nav_zip_deploy" />
+    <fragment android:id="@+id/nav_preflight" android:name="com.verops.jxs.ui.fragment.DeploymentPreflightFragment" android:label="Deployment Preflight" />
+
+    <fragment android:id="@+id/nav_env_vars" android:name="com.verops.jxs.ui.fragment.EnvVarsFragment" android:label="Environment Variables" />
+    <fragment android:id="@+id/nav_deployment_detail" android:name="com.verops.jxs.ui.fragment.DeploymentDetailFragment" android:label="Deployment Details" />
+    <fragment android:id="@+id/nav_live_build" android:name="com.verops.jxs.ui.fragment.LiveBuildStatusFragment" android:label="Live Build Status" />
+    <fragment android:id="@+id/nav_build_logs" android:name="com.verops.jxs.ui.fragment.BuildLogsFragment" android:label="Build Logs Viewer" />
+    <fragment android:id="@+id/nav_runtime_logs" android:name="com.verops.jxs.ui.fragment.RuntimeLogsFragment" android:label="Runtime Logs Viewer" />
+    <fragment android:id="@+id/nav_error_inspector" android:name="com.verops.jxs.ui.fragment.ErrorInspectorFragment" android:label="Error Inspector" />
+    <fragment android:id="@+id/nav_redeploy" android:name="com.verops.jxs.ui.fragment.RedeployFragment" android:label="Redeployment Manager" />
+    <fragment android:id="@+id/nav_rollback" android:name="com.verops.jxs.ui.fragment.RollbackManagerFragment" android:label="Rollback Management" />
+    <fragment android:id="@+id/nav_compare_deployments" android:name="com.verops.jxs.ui.fragment.DeploymentCompareFragment" android:label="Compare Deployments" />
+
+    <fragment android:id="@+id/nav_domains" android:name="com.verops.jxs.ui.fragment.DomainsFragment" android:label="Custom Domain Manager" />
+    <fragment android:id="@+id/nav_dns_records" android:name="com.verops.jxs.ui.fragment.DnsRecordsFragment" android:label="DNS Record Manager" />
+    <fragment android:id="@+id/nav_project_settings" android:name="com.verops.jxs.ui.fragment.ProjectSettingsFragment" android:label="Project Settings" />
+    <fragment android:id="@+id/nav_git_config" android:name="com.verops.jxs.ui.fragment.GitConfigFragment" android:label="Git Configuration" />
+    <fragment android:id="@+id/nav_cron_jobs" android:name="com.verops.jxs.ui.fragment.CronJobsFragment" android:label="Cron Job Manager" />
+    <fragment android:id="@+id/nav_edge_config" android:name="com.verops.jxs.ui.fragment.EdgeConfigFragment" android:label="@string/nav_edge_config" />
+    <fragment android:id="@+id/nav_redirects" android:name="com.verops.jxs.ui.fragment.RedirectsFragment" android:label="Redirect Manager" />
+    <fragment android:id="@+id/nav_routing" android:name="com.verops.jxs.ui.fragment.RoutingConfigFragment" android:label="Routing Configuration" />
+    <fragment android:id="@+id/nav_firewall" android:name="com.verops.jxs.ui.fragment.FirewallFragment" android:label="@string/nav_firewall" />
+    <fragment android:id="@+id/nav_webhooks" android:name="com.verops.jxs.ui.fragment.WebhooksFragment" android:label="@string/nav_webhooks" />
+
+    <fragment android:id="@+id/nav_telegram_bots" android:name="com.verops.jxs.ui.fragment.TelegramBotsFragment" android:label="@string/nav_telegram_bots" />
+    <fragment android:id="@+id/nav_telegram_wizard" android:name="com.verops.jxs.ui.fragment.TelegramBotWizardFragment" android:label="@string/nav_telegram_wizard" />
+    <fragment android:id="@+id/nav_api_inspector" android:name="com.verops.jxs.ui.fragment.ApiInspectorFragment" android:label="@string/nav_api_inspector" />
+    <fragment android:id="@+id/nav_notifications" android:name="com.verops.jxs.ui.fragment.NotificationsFragment" android:label="@string/nav_notifications" />
+    <fragment android:id="@+id/nav_activity" android:name="com.verops.jxs.ui.fragment.ActivityHistoryFragment" android:label="@string/nav_activity" />
+    <fragment android:id="@+id/nav_search" android:name="com.verops.jxs.ui.fragment.GlobalSearchFragment" android:label="@string/nav_search" />
+
+</navigation>
